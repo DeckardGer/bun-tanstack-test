@@ -1,0 +1,3 @@
+{
+  "extends": "@bun-tanstack-test/config/tsconfig.base.json"
+}
